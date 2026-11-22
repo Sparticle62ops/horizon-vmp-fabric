@@ -9,4 +9,7 @@ description = "Slice 1 of a Horizon port of VMP-fabric: the config model, chunk 
 [lib]
 path = "src/lib.rs"
 
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
 [workspace]
