@@ -1,0 +1,12 @@
+id = "vmpfabric"
+name = "VMP Fabric"
+version = "0.1.0"
+description = "1:1 Rust port of Very Many Players (Fabric) (ishland, MIT) for the Horizon client; slice 1 carries the 1:1 logic core with tests, upstream read at ver/26.1.1 (7e89476)."
+authors = ["ishland", "sparticle"]
+api = "0.2"
+side = "client"
+
+[native]
+game = "26.4.1"
+horizon = "66610a21ef0f07dd79a9c333f58d96a10c3b4186"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
