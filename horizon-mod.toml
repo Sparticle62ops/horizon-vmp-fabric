@@ -5,6 +5,7 @@ description = "1:1 Rust port of Very Many Players (Fabric) (ishland, MIT) for th
 authors = ["ishland", "sparticle"]
 api = "0.2"
 side = "client"
+capabilities = ["registries"]
 
 [native]
 game = "26.4.1"
